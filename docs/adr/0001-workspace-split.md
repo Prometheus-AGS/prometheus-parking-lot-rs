@@ -4,6 +4,10 @@
 
 Accepted (cr-48-workspace-split, phase-correctness-and-durability, milestone M0).
 
+The backend and feature inventory below is historical. PostgreSQL now uses
+raw SQLx for its lease queues and result mailbox, and the embedded backend
+uses redb rather than Yaque. See the [current crate map](../agent-context.md#layout).
+
 ## Date
 
 2026-10-22
