@@ -4,6 +4,11 @@
 
 Accepted (cr-25-backend-contracts, phase-correctness-and-durability, milestone M1).
 
+The references below to PostgreSQL and Yaque implementing the synchronous
+traits describe the transition. The current PostgreSQL and redb durable
+backends use `LeaseQueue` and `ResultMailbox`; the synchronous contracts
+remain for the non-durable pool. See the [current crate map](../agent-context.md#layout).
+
 ## Date
 
 2026-10-22
