@@ -596,7 +596,7 @@ jobs:
       - uses: taiki-e/install-action@v2
         with:
           tool: wasm-bindgen@${{ steps.wbg.outputs.version }}
-      - name: wasm-bindgen-test (smoke, capacity, priority, budget; Node.js)
+      - name: Run the WASM test suites (Node.js)
         timeout-minutes: 10
         # .cargo/config.toml sets wasm-bindgen-test-runner as the wasm32 runner.
         # OA-13 retains Node and now requires exact nonzero discovery/execution.
